@@ -1,6 +1,16 @@
 # TAMA-1389RCchip
 A MediaTek MT1389DE equivalent chip and manufacturing documentation
 
+Recommended verification sequence
+Test the PlusMinus arithmetic cells.
+Compile and simulate the complete processor RTL.
+Test MPEG-2 decoding against reference video frames.
+Verify audio and video synchronization.
+Verify 720 × 480 interlaced video timing.
+Test memory bandwidth and sustained playback.
+Synthesize the complete design for FPGA operation.
+Verify power consumption and timing.
+
 Copyright © 2026 Maximillian C Smith
 License: CC BY-NC-ND 4.0 International
 
